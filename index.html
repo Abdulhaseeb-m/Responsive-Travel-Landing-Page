@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExploreNow - Travel Agency</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Iconify for icons -->
+  <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo"><a href="#">ExploreNow</a></div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="btn">Book Now</button>
+      <button id="dark-mode-toggle"><iconify-icon icon="ph:moon"></iconify-icon></button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <div class="hero-content">
+      <h1>Discover the World with ExploreNow</h1>
+      <form id="search-form">
+        <input type="text" id="destination" placeholder="Destination">
+        <input type="date" id="date">
+        <input type="number" id="budget" placeholder="Budget ($)">
+        <button type="submit" class="btn">Search</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Destinations -->
+  <section id="destinations">
+  <h2>Popular Destinations</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=400&h=250&q=80" alt="Paris">
+      <h3>Paris</h3>
+      <p>The city of love and lights.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=400&h=250&q=80" alt="Bali">
+      <h3>Bali</h3>
+      <p>Experience tropical paradise.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=400&h=250&q=80" alt="New York">
+      <h3>New York</h3>
+      <p>The city that never sleeps.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1568084680786-a84f91d1153c?auto=format&fit=crop&w=400&h=250&q=80" alt="Tokyo">
+      <h3>Tokyo</h3>
+      <p>Where tradition meets technology.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=400&h=250&q=80" alt="Dubai">
+      <h3>Dubai</h3>
+      <p>Luxury, adventure, and culture.</p>
+    </div>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500048993953-d23a436266cf?auto=format&fit=crop&w=400&h=250&q=80" alt="Rome">
+      <h3>Rome</h3>
+      <p>The Eternal City awaits.</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Packages -->
+  <section id="packages">
+    <h2>Travel Packages</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Beach Escape</h3>
+        <p>Relax by the sea with our luxury package.</p>
+        <span>$899</span>
+      </div>
+      <div class="card">
+        <h3>Adventure Trip</h3>
+        <p>Thrills and adventures across the mountains.</p>
+        <span>$1299</span>
+      </div>
+      <div class="card">
+        <h3>Cultural Journey</h3>
+        <p>Discover rich heritage and traditions.</p>
+        <span>$999</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials">
+  <h2>What Our Customers Say</h2>
+  <div class="grid">
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+      <h3>Sarah Johnson</h3>
+      <p>"The trip was perfectly organized and unforgettable!"</p>
+    </div>
+    <div class="testimonial">
+      <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Michael Lee">
+      <h3>Michael Lee</h3>
+      <p>"ExploreNow made my dream vacation come true."</p>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-content">
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <p>Email: info@explorenow.com</p>
+        <p>Phone: +123 456 7890</p>
+      </div>
+      <div>
+        <h3>Follow Us</h3>
+        <a href="#"><iconify-icon icon="mdi:facebook"></iconify-icon></a>
+        <a href="#"><iconify-icon icon="mdi:instagram"></iconify-icon></a>
+        <a href="#"><iconify-icon icon="mdi:twitter"></iconify-icon></a>
+      </div>
+    </div>
+    <p class="copy">&copy; 2025 ExploreNow. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop"><iconify-icon icon="mdi:arrow-up"></iconify-icon></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
